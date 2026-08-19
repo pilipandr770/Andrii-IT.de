@@ -1,0 +1,92 @@
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-title {
+  font-size: clamp(30px, 4vw, 42px);
+  color: var(--text);
+  max-width: 16ch;
+}
+
+.about-lead { font-size: 16.5px; max-width: 48ch; }
+
+.about-quote-card {
+  padding: 34px;
+  position: relative;
+}
+
+.about-quote-card::before {
+  content: "\201C";
+  position: absolute;
+  top: 8px;
+  left: 24px;
+  font-family: var(--font-display);
+  font-size: 70px;
+  color: var(--accent-soft);
+  line-height: 1;
+}
+
+.about-quote {
+  font-family: var(--font-display);
+  font-size: 19px;
+  color: var(--text);
+  font-style: italic;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.about-quote-attr {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--muted-2);
+}
+
+.about-body-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.about-article h2 { font-size: 26px; color: var(--text); }
+.about-article h3 { font-size: 18px; color: var(--text); margin-top: 30px; }
+.about-article p { font-size: 15.5px; }
+
+.about-list { display: flex; flex-direction: column; gap: 11px; }
+.about-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+.about-list li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 8px; height: 1px;
+  background: var(--accent);
+}
+.about-list.compact li { color: var(--text); font-size: 14px; }
+
+.about-aside { padding: 30px; position: sticky; top: 110px; }
+.about-aside h3 { font-size: 16px; color: var(--text); margin-bottom: 18px; }
+.about-aside-cta { width: 100%; justify-content: center; margin-top: 24px; }
+.about-aside-email {
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.about-aside-email:hover { color: var(--accent-2); }
+
+@media (max-width: 980px) {
+  .about-hero-grid { grid-template-columns: 1fr; }
+  .about-body-grid { grid-template-columns: 1fr; }
+  .about-aside { position: static; }
+}

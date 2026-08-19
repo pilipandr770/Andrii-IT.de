@@ -1,0 +1,23 @@
+.notfound-section {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 0;
+}
+
+.notfound-box { max-width: 480px; margin: 0 auto; text-align: center; }
+
+.notfound-code {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 16px;
+  margin-bottom: 22px;
+}
+
+.notfound-box h1 { font-size: clamp(26px, 3.4vw, 34px); color: var(--text); }
+.notfound-box p { font-size: 15px; margin-bottom: 26px; }
+.notfound-box .btn { margin: 0 auto; }
