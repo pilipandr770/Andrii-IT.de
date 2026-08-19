@@ -35,20 +35,10 @@ export default function Impressum() {
             </a>
           </p>
 
-          <h3>Registereintrag</h3>
+          <h3>Umsatzsteuer</h3>
           <p>
-            Eingetragen im Handelsregister
-            <br />
-            Registergericht: Amtsgericht Frankfurt am Main
-            <br />
-            Registernummer: DE456902445
-          </p>
-
-          <h3>Umsatzsteuer-Identifikationsnummer</h3>
-          <p>
-            USt-IdNr.: DE456902445
-            <br />
-            gemäß § 27a Umsatzsteuergesetz
+            Kleinunternehmer im Sinne des § 19 UStG. Es wird keine
+            Umsatzsteuer ausgewiesen und keine Umsatzsteuer erhoben.
           </p>
         </Reveal>
 

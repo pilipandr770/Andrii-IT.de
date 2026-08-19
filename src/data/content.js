@@ -35,7 +35,7 @@ export const regulations = [
 
 export const stats = [
   { value: "48 Std.", label: "Antwort auf die erste Anfrage & Grobeinschätzung" },
-  { value: "3", label: "eigene Compliance- und KI-Plattformen im Live-Betrieb" },
+  { value: "2", label: "eigene Compliance- und KI-Plattformen im Live-Betrieb" },
   { value: "1:1", label: "direkter Draht zum Entwickler, keine Zwischenstationen" },
 ];
 
@@ -102,13 +102,6 @@ export const projects = [
     tag: "KI & Kundenkontakt",
     description:
       "WhatsApp-Bot-Service mit KI-Anbindung für Unternehmen, die Kundenanfragen automatisiert und dennoch persönlich beantworten wollen.",
-  },
-  {
-    name: "vat-verifizierung.de",
-    url: "https://vat-verifizierung.de",
-    tag: "B2B-Compliance",
-    description:
-      "Prüfung und Verifizierung von USt-IdNr. für B2B-Geschäfte — schnelle, nachvollziehbare Compliance-Checks vor Vertragsabschluss.",
   },
 ];
 

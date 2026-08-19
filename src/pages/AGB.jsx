@@ -101,9 +101,12 @@ export default function AGB() {
             (netto). Bei Zahlungsverzug gelten die gesetzlichen
             Regelungen (§§ 286 ff. BGB), einschließlich
             Verzugszinsen und ggf. Verzugspauschale nach § 288 Abs. 5
-            BGB. Alle genannten Preise verstehen sich, sofern nicht
-            anders angegeben, zzgl. der jeweils geltenden gesetzlichen
-            Umsatzsteuer.
+            BGB.
+          </p>
+          <p>
+            Der Auftragnehmer ist Kleinunternehmer im Sinne des § 19
+            UStG. Auf den genannten Preisen wird daher keine
+            Umsatzsteuer ausgewiesen und keine Umsatzsteuer erhoben.
           </p>
         </Reveal>
 
