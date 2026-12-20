@@ -14,6 +14,13 @@ Flask-репозитория `Rozoom-KI`.
 - Собственные CSS-токены (без Bootstrap/Tailwind) — тема "Ink & Statute":
   тёмный фон, шрифты Fraunces (заголовки) / IBM Plex Mono (лейблы) / Inter (текст)
 
+## Прямые ссылки на страницы
+
+При сборке `vite.config.js` пишет отдельный HTML-файл для каждой страницы
+(`dist/impressum.html`, `dist/kontakt.html` …), поэтому прямые ссылки работают
+и без правила Rewrite в Render. Новую страницу нужно добавить в `src/App.jsx`
+и в `src/data/pages.js`.
+
 ## Структура
 
 ```
