@@ -9,11 +9,11 @@ export default function Impressum() {
         <Reveal as="div" className="section-head">
           <p className="kicker">Rechtliches</p>
           <h1>Impressum</h1>
-          <p>Angaben gemäß § 5 TMG</p>
+          <p>Angaben gemäß § 5 DDG</p>
         </Reveal>
 
         <Reveal as="div" delay={0.05} className="legal-block">
-          <h2>Angaben gemäß § 5 TMG</h2>
+          <h2>Angaben gemäß § 5 DDG</h2>
           <p>
             {brand.founder}
             <br />
@@ -40,10 +40,13 @@ export default function Impressum() {
             Kleinunternehmer im Sinne des § 19 UStG. Es wird keine
             Umsatzsteuer ausgewiesen und keine Umsatzsteuer erhoben.
           </p>
+          <p>
+            Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE456902445
+          </p>
         </Reveal>
 
         <Reveal as="div" delay={0.08} className="legal-block">
-          <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+          <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
           <p>
             {brand.founder}
             <br />
@@ -54,13 +57,6 @@ export default function Impressum() {
         <Reveal as="div" delay={0.1} className="legal-block">
           <h2>Streitschlichtung</h2>
           <p>
-            Die Europäische Kommission stellt eine Plattform zur
-            Online-Streitbeilegung (OS) bereit:{" "}
-            <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer">
-              https://ec.europa.eu/consumers/odr/
-            </a>
-          </p>
-          <p>
             Wir sind nicht bereit oder verpflichtet, an
             Streitbeilegungsverfahren vor einer
             Verbraucherschlichtungsstelle teilzunehmen.
@@ -70,9 +66,9 @@ export default function Impressum() {
         <Reveal as="div" delay={0.12} className="legal-block">
           <h2>Haftung für Inhalte</h2>
           <p>
-            Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene
+            Als Diensteanbieter sind wir für eigene
             Inhalte auf diesen Seiten nach den allgemeinen Gesetzen
-            verantwortlich. Nach §§ 8 bis 10 TMG sind wir als
+            verantwortlich. Nach Art. 8 der Verordnung (EU) 2022/2065 sind wir als
             Diensteanbieter jedoch nicht verpflichtet, übermittelte oder
             gespeicherte fremde Informationen zu überwachen oder nach
             Umständen zu forschen, die auf eine rechtswidrige Tätigkeit
