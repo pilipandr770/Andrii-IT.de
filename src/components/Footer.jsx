@@ -58,7 +58,7 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <span>© {year} {brand.founder} · {brand.name}</span>
-        <span>Gemäß § 5 TMG registriert in Frankfurt am Main</span>
+        <span>Frankfurt am Main</span>
       </div>
     </footer>
   );
